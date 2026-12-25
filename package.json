@@ -1,0 +1,14 @@
+{
+  "name": "premade",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Application Premade — socle technique et intégration Certi-Pay",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
